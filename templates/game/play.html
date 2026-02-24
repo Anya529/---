@@ -1,0 +1,39 @@
+{% extends 'base.html' %}
+{% block title %}Игра | RoboGame{% endblock %}
+
+{% block content %}
+<div class="layout">
+  <section class="field">
+    <div class="field__title">Поле</div>
+    <div class="field__placeholder">[Сетка уровня появится позже]</div>
+
+    <div class="controls">
+      <button type="button">Запустить</button>
+      <button type="button">Шаг вперед</button>
+      <button type="button">Стоп</button>
+    </div>
+  </section>
+
+  <aside class="editor">
+    <div class="editor__title">Команды</div>
+    <textarea class="editor__textarea" rows="14"
+      placeholder="Пример:
+loop 4
+  robot.move 1
+  robot.rotate right
+end"></textarea>
+    <div class="controls">
+      <button type="button">Очистить команды</button>
+        <div class="hint">
+        </div>
+    </div>
+  </aside>
+
+  <div class="rules">
+    <div class="field__title">Правила</div>
+    <div class="field__text">move, rotate, drill, load, put, loop</div>
+  </div>
+</div>
+
+
+{% endblock %}
