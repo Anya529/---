@@ -80,6 +80,7 @@ body {
     border-radius: 10px;
     border:1px solid #bbb;
     font-family: Consolas, monospace;
+    box-sizing: border-box;
     }
 
 .hint {
@@ -87,3 +88,17 @@ body {
     font-size: 12px;
     color:#555;
     }
+
+.level{
+    width: 600px;
+    height: 60px;
+    padding: 10px;
+    border:2px solid #bbb;
+    border-radius: 10px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#666;
+    background:#fff;
+    font-size: 32px;
+}

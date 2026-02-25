@@ -10,9 +10,22 @@
 <body>
   <header class="topbar">
     <div class="brand">RoboGame</div>
-    <nav class="nav"><a href="/game/">Игра</a></nav>
+    <nav class="nav"><a href="{% url 'game_play' %}">Игра</a></nav>
   </header>
-
+  <div class="container">
+    <select class="level">
+      <option>Уровень 1</option>
+      <option>Уровень 2</option>
+      <option>Уровень 3</option>
+      <option>Уровень 4</option>
+      <option>Уровень 5</option>
+      <option>Уровень 6</option>
+      <option>Уровень 7</option>
+      <option>Уровень 8</option>
+      <option>Уровень 9</option>
+      <option>Уровень 10</option>
+    </select>
+  </div>
   <main class="container">
     {% block content %}{% endblock %}
   </main>
