@@ -1,0 +1,71 @@
+[
+  {
+    "model": "game.level",
+    "pk": 1,
+    "fields": {
+      "number": 1,
+      "title": "Старт: дойди до финиша",
+      "width": 8,
+      "height": 8,
+      "base_points": 100,
+      "map_json": {
+        "robot": {"x": 1, "y": 6, "dir": "E"},
+        "finish": {"x": 6, "y": 1},
+        "walls": [
+          {"x": 3, "y": 5},
+          {"x": 3, "y": 4},
+          {"x": 3, "y": 3}
+        ]
+      }
+    }
+  }
+,
+  {
+    "model": "game.level",
+    "pk": 2,
+    "fields": {
+      "number": 2,
+      "title": "Обход препятствий",
+      "width": 8,
+      "height": 8,
+      "base_points": 120,
+      "map_json": {
+        "robot": {"x": 1, "y": 7, "dir": "E"},
+        "finish": {"x": 7, "y": 1},
+        "walls": [
+          {"x": 3, "y": 6},
+          {"x": 3, "y": 5},
+          {"x": 4, "y": 5},
+          {"x": 5, "y": 5}
+        ]
+      }
+    }
+  }
+,
+  {
+    "model": "game.level",
+    "pk": 3,
+    "fields": {
+      "number": 3,
+      "title": "Повороты направо и налево",
+      "width": 10,
+      "height": 10,
+      "base_points": 130,
+      "map_json": {
+        "robot": {"x": 1, "y": 7, "dir": "E"},
+        "finish": {"x": 7, "y": 1},
+        "walls": [
+          {"x": 3, "y": 6},
+          {"x": 3, "y": 5},
+          {"x": 4, "y": 5},
+          {"x": 5, "y": 5},
+          {"x": 5, "y": 4},
+          {"x": 5, "y": 3},
+          {"x": 4, "y": 3},
+          {"x": 3, "y": 3},
+          {"x": 2, "y": 3}
+        ]
+      }
+    }
+  }
+]

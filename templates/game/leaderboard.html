@@ -1,0 +1,26 @@
+{% extends 'base.html' %}
+{% block content %}
+  <h1>Рейтинг</h1>
+  <table>
+    <tr>
+      <th>Место</th>
+      <th>Игрок</th>
+      <th>Очки</th>
+    </tr>
+    {% for row in rows %}
+      <tr>
+        <td>{{ forloop.counter }}</td>
+        <td>{{ row.user__username }}</td>
+        <td>{{ row.total_points }}</td>
+      </tr>
+    {% empty %}
+      <tr>
+        <td colspan="3">Пока нет результатов</td>
+      </tr>
+    {% endfor %}
+  </table>
+<form method="post" action="{% url 'add_test_result' %}">
+    {% csrf_token %}
+    <div class="controls"><button type="submit">Добавить тестовый результат</button></div>
+</form>
+{% endblock %}
